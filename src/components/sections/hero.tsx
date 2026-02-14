@@ -5,7 +5,7 @@ export const Hero = () => {
   const { personal, socials } = PORTFOLIO_DATA;
 
   return (
-    <section className="relative w-full min-h-[55vh] bg-gradient-to-br from-[#00C6FF] to-[#0040CC] flex items-center pt-32 pb-20 overflow-hidden">
+    <section className="relative w-full min-h-[55vh] bg-linear-to-br from-[#00C6FF] to-[#0040CC] flex items-center pt-32 pb-20 overflow-hidden">
       {/* Decorative Background Circles (Glassmorphism) */}
       <div className="absolute top-20 left-10 w-32 h-32 bg-white rounded-full mix-blend-overlay filter blur-3xl opacity-20 animate-pulse" />
       <div className="absolute bottom-1/4 right-10 w-64 h-64 bg-white rounded-full mix-blend-overlay filter blur-[100px] opacity-15 animate-pulse delay-1000" />
@@ -20,7 +20,7 @@ export const Hero = () => {
             </p>
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight leading-tight">
               Hi all, I'm <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-blue-100">
+              <span className="text-transparent bg-clip-text bg-linear-to-r from-white to-blue-100">
                 {personal.name}
               </span>
             </h1>
@@ -132,7 +132,7 @@ export const Hero = () => {
       {/* Wave Shape Divider */}
       <div className="absolute bottom-0 left-0 w-full leading-none rotate-180">
         <svg
-          className="relative block w-[calc(100%+1.3px)] h-[60px]"
+          className="relative block w-[calc(100%+1.3px)] h-15"
           data-name="Layer 1"
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 1200 120"

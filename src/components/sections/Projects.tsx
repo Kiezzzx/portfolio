@@ -23,7 +23,7 @@ export const Projects = () => {
           {projects.map((project, index) => (
             <div key={index} className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-slate-100 flex flex-col">
               <h3 className="text-2xl font-bold text-slate-800 mb-4">{project.title}</h3>
-              <p className="text-slate-600 leading-relaxed mb-8 flex-grow">
+              <p className="text-slate-600 leading-relaxed mb-8 grow">
                 {project.description}
               </p>
               

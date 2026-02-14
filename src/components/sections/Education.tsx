@@ -5,7 +5,7 @@ export const Education = () => {
   const { education } = PORTFOLIO_DATA;
 
   return (
-    <section className="relative w-full py-24 bg-gradient-to-r from-cyan-500 to-blue-600" id="education">
+    <section className="relative w-full py-24 bg-linear-to-r from-cyan-500 to-blue-600" id="education">
       <div className="container mx-auto px-6 relative z-10">
         {/* Header */}
         <div className="flex items-center gap-6 mb-16">
@@ -39,7 +39,7 @@ export const Education = () => {
 
       {/* Skewed Triangle Divider */}
       <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
-        <svg className="relative block w-full h-[60px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <svg className="relative block w-full h-15" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
             <path d="M1200 120L0 120 0 0 1200 120z" className="fill-white"></path>
         </svg>
       </div>
