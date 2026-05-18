@@ -5,7 +5,7 @@ export const Education = () => {
   const { education } = PORTFOLIO_DATA;
 
   return (
-    <section className="relative w-full py-24 bg-linear-to-r from-cyan-500 to-blue-600" id="education">
+    <section className="relative w-full py-32 bg-linear-to-r from-cyan-500 to-blue-600" id="education">
       <div className="container mx-auto px-6 relative z-10">
         {/* Header */}
         <div className="flex items-center gap-6 mb-16">

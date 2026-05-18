@@ -1,18 +1,22 @@
 import React from "react";
+import { TechWireIcon } from "../ui/iconography";
 
 const TECH_STACK = [
-  "Python", "Django", "JavaScript", "React", "Next.js", "AWS", "Heroku", "GitHub", "Docker"
+    "JavaScript", "Python", "Java", "HTML/CSS", "C++",
+    "React", "Node.js", "JUnit",
+    "PostgreSQL", "MongoDB",
+    "AWS", "Heroku", "Docker", "Git"
 ];
 
 const SKILLS = [
-  "Building responsive Single-Page-Apps (SPA) & PWA in React.js",
-  "Building RESTful APIs in Django & Django REST Framework",
-  "Cloud-native development using AWS and Docker"
+  "Building responsive Single-Page-Apps (SPAs) in React.js",
+  "Architecting secure RESTful APIs in Node.js and Java",
+  "Cloud-native development using Docker, Heroku and AWS"
 ];
 
 export const WhatIDo = () => {
   return (
-    <section className="w-full py-28 bg-white" id="what-i-do">
+    <section className="w-full py-32 bg-white" id="what-i-do">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-24">
@@ -42,13 +46,11 @@ export const WhatIDo = () => {
             {/* Tech Badges */}
             <div className="flex flex-wrap gap-6 justify-center md:justify-start">
               {TECH_STACK.map((tech) => (
-                <div key={tech} className="group relative" title={tech}>
-                  <div className="w-16 h-16 rounded-full bg-white shadow-lg flex items-center justify-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 cursor-default">
-                    {/* Using text as placeholder for icons */}
-                    <span className="text-[10px] font-bold text-slate-600 text-center leading-tight px-1">
-                        {tech}
-                    </span>
+                <div key={tech} className="group relative w-16" title={tech}>
+                  <div className="w-16 h-16 rounded-2xl bg-white shadow-lg flex items-center justify-center hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-slate-100 cursor-default text-sky-600">
+                    <TechWireIcon tech={tech} />
                   </div>
+                  <p className="mt-2 text-[10px] font-semibold text-slate-600 text-center leading-tight">{tech}</p>
                 </div>
               ))}
             </div>
@@ -57,7 +59,9 @@ export const WhatIDo = () => {
             <ul className="space-y-4">
               {SKILLS.map((skill, index) => (
                 <li key={index} className="flex items-start gap-3 text-lg text-slate-600">
-                  <span className="mt-1 text-yellow-500">⚡</span>
+                  <svg className="mt-1 w-5 h-5 text-sky-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M13 2L6 13h5l-1 9 8-12h-5l0-8z" />
+                  </svg>
                   <span>{skill}</span>
                 </li>
               ))}

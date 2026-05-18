@@ -8,7 +8,7 @@ const SKILLS = [
 
 export const Proficiency = () => {
   return (
-    <section className="w-full py-28 bg-white" id="proficiency">
+    <section className="w-full py-32 bg-white" id="proficiency">
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-16 lg:gap-24 items-center">
           {/* Left Column: Proficiency Bars */}

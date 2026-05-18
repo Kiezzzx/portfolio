@@ -6,6 +6,7 @@ export const PORTFOLIO_DATA = {
     phone: "+61-431-267-992",
     linkedin: "https://linkedin.com/in/xi-zhao-9404ab273",
     website: "https://xi-zhao-portfolio.vercel.app",
+    resume: "/Xi_Zhao_Resume.pdf",
     description: "Master of Software Engineering graduate with expertise in React, Node.js, Python, and Java. Experienced in building scalable web applications, microservices, and distributed systems.",
   },
   education: [
@@ -73,7 +74,7 @@ export const PORTFOLIO_DATA = {
   navLinks: [
     { label: "About", href: "#about" },
     { label: "Projects", href: "#projects" },
-    { label: "Skills", href: "#skills" },
+    { label: "Skills", href: "#what-i-do" },
     { label: "Contact", href: "#contact" },
   ],
 };
